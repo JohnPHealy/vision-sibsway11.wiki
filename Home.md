@@ -4,10 +4,17 @@ What I did:
 - brainstormed some ideas (props, player abilities, theme, concept, assets) that I would apply to my game.
 - looked up some assets in Unity asset store that i would best suit my level.
 - did some rough sketches of the layout of the level.
-- after I have decide on the concept/layout of my game, I went and started building my level in Unity.
+
 
 My game:
-my initial thought was to build 
+- main actions of the game are moving, jumping, crouching, looting/collecting.
+- player emits light (it will be a dark level and the player will be surrounded with a light glow)
+- player can collect coins lying around.
+- there will be spikes and acid pools and the player can take damage by jumping/falling on them.
+- the moving platforms takes the player from one place to another.
+
+
+
 
 Rough designs/sketches of layout of the level:
 https://aggie.io/xwdgnxc9ri
