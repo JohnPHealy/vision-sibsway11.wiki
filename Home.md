@@ -14,7 +14,12 @@ My game:
 - the moving platforms takes the player from one place to another.
 
 
+Feedbacks:
+I playtested my game on the 19th of April and received some feedbacks from my classmates.
 
+- level design looks really nice
+- the props used (especially the wheelbarrow, hay and the scarecrow) suits the game very well
+- 
 
 Rough designs/sketches of layout of the level:
 https://aggie.io/xwdgnxc9ri
