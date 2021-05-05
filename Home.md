@@ -30,7 +30,8 @@ I playtested my game on the 19th of April and got some feedbacks from my classma
 Issues and how I fixed them:
 - player was not able to jump on the moving platforms, I had to remove platform catcher component and change the platform layer to ground.
 - had errors in some of scripts so I had to check each line of my code.
-- I couldn't get the point light to appear around the player, I had to increase the intensity,
+- I couldn't get the point light to appear around the player, I had to increase the intensity.
+- I couldn't get the acid pools to work (player respawn) so I had make a new script.
 
 Rough designs/sketches of layout of the level:
 https://aggie.io/xwdgnxc9ri
