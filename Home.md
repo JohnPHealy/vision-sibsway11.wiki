@@ -36,7 +36,11 @@ Issues and how I fixed them:
 Rough designs/sketches of layout of the level:
 https://aggie.io/xwdgnxc9ri
 
+Link to itch:
+https://sibz.itch.io/vision-game
 
+
+After I built my game and uploaded on itch, my acid pool asset broke and I wasnt sure if it was to do with Unity itself.
 
 
 Assets I used from Unity asset store:
